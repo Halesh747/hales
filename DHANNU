@@ -1,6 +1,25 @@
 a=10
 b=20
 print(a+b)
+$ git init
+$ git add my_file.txt
+$ git commit -m "Your commit message here"
+$ git commit -m "Add a new file called my_file.txt"
+
+$ git checkout master
+$ git checkout -b feature-branch
+$ git add .
+$ git commit -m "Your commit message for feature-branch"
+$ git checkout master
+$ git merge feature-branch
+
+$ git stash save "Your stash message"
+$ git checkout target-branch
+$ git stash apply
+
+$ git clone <repository_url> 
+$ git clone https://github.com/username/repo-name.git
+
 cd git-rebase-Demo
 git branch
 git branch -r
@@ -46,3 +65,4 @@ git log --oneline -5
 git log --oneline -5
 git show ca32b39
 git log -n 1 ca32b39
+
