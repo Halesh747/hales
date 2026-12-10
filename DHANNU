@@ -14,6 +14,7 @@ git add test.py
 git rebase --continue
 git push origin prince
 git status 
+
 git checkout master 
 git checkout -b feature-branch 
 git add test.py
@@ -21,6 +22,7 @@ git commit -m "Add new feature"
 git checkout master
 git merge feature-branch -m "Mergingfeature branch into master"
 git log --oneline --graph --all
+
 git status
 git tag v1.0
 git tag
@@ -30,6 +32,7 @@ git log --oneline
 git tag v1.1 11faf27
 git show v1.1
 git push origin v1.1 
+
 git status 
 git branch 
 git checkout -b source-branch 
@@ -39,4 +42,7 @@ git checkout master
 git log source-branch --oneline -3 
 git cherry-pick 996ca71^..68e24d4
 git log --oneline -5 
-git log --oneline -5 git show ca32b39 git log -n 1 ca32b39
+
+git log --oneline -5
+git show ca32b39
+git log -n 1 ca32b39
